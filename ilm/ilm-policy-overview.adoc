@@ -63,7 +63,7 @@ Por exemplo, você pode ter três tags chamadas Ouro, Prata e Bronze. Você pode
 
 
 
-NOTE: Você podelink:../ilm/creating-ilm-policy.html#activate-ilm-policy["crie no máximo 10 tags de política"] para sua grade.
+NOTE: Você pode link:../ilm/creating-ilm-policy.html#activate-ilm-policy["Crie no máximo 40 tags de política"] para sua grid.
 
 Etiqueta de política ILM padrão:: Uma tag de política ILM padrão é criada automaticamente quando você instala o StorageGRID. Cada grade deve ter uma política ativa que é atribuída à tag padrão. A política padrão se aplica a quaisquer buckets S3 não marcados.
 

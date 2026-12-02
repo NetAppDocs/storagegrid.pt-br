@@ -257,7 +257,7 @@ Alternativamente, você pode ativar uma única política na página *ILM* > *Pol
 --
 .Ative várias políticas
 --
-Para ativar várias políticas, você deve criar tags de política e atribuir uma política a cada tag.  Você pode criar no máximo 10 tags de política para sua grade.
+Para ativar várias políticas, você deve criar etiquetas de política e atribuir uma política a cada etiqueta. Você pode criar no máximo 40 etiquetas de política para sua grid.
 
 
 TIP: Quando várias tags de política estão em uso, se os locatários reatribuírem frequentemente tags de política aos buckets, o desempenho da grade poderá ser afetado.  Se você tiver locatários não confiáveis, considere usar apenas a tag de política Padrão.
