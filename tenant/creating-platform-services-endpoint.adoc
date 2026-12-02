@@ -449,9 +449,13 @@ A senha para descriptografar a chave privada do cliente.  Se a chave privada nã
 ** Uma mensagem de sucesso será exibida se o endpoint puder ser alcançado usando as credenciais especificadas. A conexão com o endpoint é validada a partir de um nó em cada local.
 ** Uma mensagem de erro será exibida se a validação do endpoint falhar. Se você precisar modificar o endpoint para corrigir o erro, selecione *retornar aos detalhes do endpoint* e atualize as informações. Em seguida, selecione *testar e criar endpoint*.
 +
+[NOTE]
+====
+*** A criação de endpoint falha se os serviços de plataforma não estiverem ativados para sua conta de locatário. Contacte o administrador do StorageGRID.
+*** Após salvar um endpoint de webhook, o StorageGRID envia a seguinte mensagem de teste para verificar se o endpoint está acessível: `{"testMessage":"StorageGRID Test Message"}`. Você pode ignorar essas mensagens de teste.
 
-NOTE: A criação de endpoint falha se os serviços de plataforma não estiverem ativados para sua conta de locatário. Contacte o administrador do StorageGRID.
 
+====
 
 
 

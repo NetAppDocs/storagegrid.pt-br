@@ -53,7 +53,7 @@ Selecionar *testar conexão* faz com que o StorageGRID valide que o endpoint dos
 
 Você pode usar a mensagem *último erro* na página de detalhes do endpoint para ajudar a determinar o que está causando o erro. Alguns erros podem exigir que você edite o endpoint para resolver o problema. Por exemplo, um erro de espelhamento de nuvem pode ocorrer se o StorageGRID não conseguir acessar o bucket do destino S3 porque ele não tem as permissões de acesso corretas ou a chave de acesso expirou. A mensagem é "as credenciais de endpoint ou o acesso de destino precisa ser atualizado", e os detalhes são "AccessDenied" ou "InvalidAccessKeyId".
 
-Se você precisar editar o endpoint para resolver um erro, selecionar *testar e salvar alterações* faz com que o StorageGRID valide o endpoint atualizado e confirme que ele pode ser alcançado com as credenciais atuais. A conexão com o endpoint é validada a partir de um nó em cada local.
+Se você precisar editar o endpoint para resolver um erro, selecionar *Test and save changes* faz com que o StorageGRID valide o endpoint atualizado e confirme que ele pode ser acessado com as credenciais atuais. A conexão com o endpoint é validada a partir de um nó em cada site. Além disso, depois que você salva o endpoint do webhook, o StorageGRID envia a seguinte mensagem de teste para verificar se o endpoint pode ser acessado: `{"testMessage":"StorageGRID Test Message"}`. Você pode ignorar essas mensagens de teste.
 
 .Passos
 . Selecione o ponto final.
